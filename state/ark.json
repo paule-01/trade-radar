@@ -269,384 +269,384 @@
   }
  },
  "ARKG": {
-  "date": "12/23/2026",
+  "date": "12/24/2026",
   "holdings": {
    "ABSI": {
     "company": "ABSCI CORP",
-    "shares": 11362561.0,
-    "value": 96013640.45,
-    "weight": 5.39
+    "shares": 11246321.0,
+    "value": 95481265.29,
+    "weight": 5.4
    },
    "ADPT": {
     "company": "ADAPTIVE BIOTECHNOLOGIES",
-    "shares": 1489168.0,
-    "value": 47415109.12,
-    "weight": 2.66
+    "shares": 1473936.0,
+    "value": 46635335.04,
+    "weight": 2.64
    },
    "ALMR": {
     "company": "ALAMAR BIOSCIENCES INC",
-    "shares": 1051874.0,
-    "value": 36794552.52,
-    "weight": 2.06
+    "shares": 1041114.0,
+    "value": 36168300.36,
+    "weight": 2.05
    },
    "ANT": {
     "company": "ANTHROPIC PBC-CL A",
-    "shares": 257424.0,
-    "value": 35485898.4,
-    "weight": 1.99
+    "shares": 254792.0,
+    "value": 38960244.72,
+    "weight": 2.2
    },
    "ARCT UQ": {
     "company": "ARCTURUS THERAPEUTICS HOLDIN",
-    "shares": 3596723.0,
-    "value": 27335094.8,
-    "weight": 1.53
+    "shares": 3559931.0,
+    "value": 27909859.04,
+    "weight": 1.58
    },
    "BEAM": {
     "company": "BEAM THERAPEUTICS INC",
-    "shares": 2617887.0,
-    "value": 68536281.66,
-    "weight": 3.85
+    "shares": 2591111.0,
+    "value": 67964841.53,
+    "weight": 3.84
    },
    "BFLY": {
     "company": "BUTTERFLY NETWORK INC",
-    "shares": 4623034.0,
-    "value": 26489984.82,
-    "weight": 1.49
+    "shares": 4575746.0,
+    "value": 25349632.84,
+    "weight": 1.43
    },
    "CDNA": {
     "company": "CAREDX INC",
-    "shares": 611368.0,
-    "value": 52675466.88,
-    "weight": 2.96
+    "shares": 605120.0,
+    "value": 50025270.4,
+    "weight": 2.83
    },
    "CERS": {
     "company": "CERUS CORP",
-    "shares": 7521862.0,
-    "value": 18503780.52,
-    "weight": 1.04
+    "shares": 7444918.0,
+    "value": 18537845.82,
+    "weight": 1.05
    },
    "CMPS": {
     "company": "COMPASS PATHWAYS PLC",
-    "shares": 5140379.0,
-    "value": 57418033.43,
+    "shares": 5087795.0,
+    "value": 56881548.1,
     "weight": 3.22
    },
    "CRSP": {
     "company": "CRISPR THERAPEUTICS AG",
-    "shares": 2151683.0,
-    "value": 84432040.92,
-    "weight": 4.74
+    "shares": 2129675.0,
+    "value": 85123109.75,
+    "weight": 4.81
    },
    "FRNM": {
     "company": "FREENOME INC",
-    "shares": 1612315.0,
-    "value": 16977676.95,
-    "weight": 0.95
+    "shares": 1595827.0,
+    "value": 16612559.07,
+    "weight": 0.94
    },
    "GENB": {
     "company": "GENERATE BIOMEDICINES INC",
-    "shares": 1481017.0,
-    "value": 18142458.25,
-    "weight": 1.02
+    "shares": 1465873.0,
+    "value": 18777833.13,
+    "weight": 1.06
    },
    "GH": {
     "company": "GUARDANT HEALTH INC",
-    "shares": 529159.0,
-    "value": 92682198.85,
-    "weight": 5.2
+    "shares": 523751.0,
+    "value": 92033525.72,
+    "weight": 5.21
    },
    "IAM": {
     "company": "IAMBIC THERAPEUTICS INC",
-    "shares": 1522426.0,
-    "value": 30981369.1,
-    "weight": 1.74
+    "shares": 1506858.0,
+    "value": 33331698.96,
+    "weight": 1.89
    },
    "ILMN": {
     "company": "ILLUMINA INC",
-    "shares": 336116.0,
-    "value": 78136886.52,
-    "weight": 4.38
+    "shares": 332684.0,
+    "value": 77152746.44,
+    "weight": 4.36
    },
    "IONS": {
     "company": "IONIS PHARMACEUTICALS INC",
-    "shares": 821618.0,
-    "value": 21961849.14,
-    "weight": 1.23
+    "shares": 813218.0,
+    "value": 21582805.72,
+    "weight": 1.22
    },
    "KYMR": {
     "company": "KYMERA THERAPEUTICS INC",
-    "shares": 110858.0,
-    "value": 16885890.56,
+    "shares": 109730.0,
+    "value": 16849041.5,
     "weight": 0.95
    },
    "LLY": {
     "company": "ELI LILLY & CO",
-    "shares": 54511.0,
-    "value": 72048278.92,
-    "weight": 4.04
+    "shares": 53959.0,
+    "value": 71723921.57,
+    "weight": 4.06
    },
    "MASS": {
     "company": "908 DEVICES INC",
-    "shares": 1846307.0,
-    "value": 19755484.9,
-    "weight": 1.11
+    "shares": 1827419.0,
+    "value": 18822415.7,
+    "weight": 1.06
    },
    "NRIX": {
     "company": "NURIX THERAPEUTICS INC",
-    "shares": 2430303.0,
-    "value": 37742605.59,
-    "weight": 2.12
+    "shares": 2405447.0,
+    "value": 38054171.54,
+    "weight": 2.15
    },
    "NTLA": {
     "company": "INTELLIA THERAPEUTICS INC",
-    "shares": 2783857.0,
-    "value": 26140417.23,
-    "weight": 1.47
+    "shares": 2755385.0,
+    "value": 26231265.2,
+    "weight": 1.48
    },
    "NTRA": {
     "company": "NATERA INC",
-    "shares": 246906.0,
-    "value": 77871683.34,
-    "weight": 4.37
+    "shares": 244386.0,
+    "value": 76612567.14,
+    "weight": 4.33
    },
    "PACB": {
     "company": "PACIFIC BIOSCIENCES OF CALIF",
-    "shares": 11355079.0,
-    "value": 18281677.19,
-    "weight": 1.03
+    "shares": 11238919.0,
+    "value": 18656605.54,
+    "weight": 1.06
    },
    "PRME": {
     "company": "PRIME MEDICINE INC",
-    "shares": 8801774.0,
-    "value": 35647184.7,
-    "weight": 2.0
+    "shares": 8711734.0,
+    "value": 35892344.08,
+    "weight": 2.03
    },
    "QSI": {
     "company": "QUANTUM-SI INC",
-    "shares": 6551378.0,
-    "value": 7337543.36,
-    "weight": 0.41
+    "shares": 6484362.0,
+    "value": 7067954.58,
+    "weight": 0.4
    },
    "RXRX": {
     "company": "RECURSION PHARMACEUTICALS-A",
-    "shares": 13527071.0,
-    "value": 40040130.16,
-    "weight": 2.25
+    "shares": 13388687.0,
+    "value": 38827192.3,
+    "weight": 2.2
    },
    "SCTX": {
     "company": "SCRIBE THERAPEUTICS INC",
-    "shares": 1400676.0,
-    "value": 16584003.84,
-    "weight": 0.93
+    "shares": 1386348.0,
+    "value": 17218442.16,
+    "weight": 0.97
    },
    "SDGR": {
     "company": "SCHRODINGER INC",
-    "shares": 1824542.0,
-    "value": 45266887.02,
-    "weight": 2.54
+    "shares": 1805878.0,
+    "value": 43593894.92,
+    "weight": 2.47
    },
    "TEM": {
     "company": "TEMPUS AI INC-CL A",
-    "shares": 2370690.0,
-    "value": 161847006.3,
-    "weight": 9.08
+    "shares": 2346442.0,
+    "value": 157633973.56,
+    "weight": 8.92
    },
    "TWST": {
     "company": "TWIST BIOSCIENCE CORP",
-    "shares": 1237867.0,
-    "value": 156070271.36,
-    "weight": 8.76
+    "shares": 1225211.0,
+    "value": 153041106.01,
+    "weight": 8.66
    },
    "TXG": {
     "company": "10X GENOMICS INC-CLASS A",
-    "shares": 2160522.0,
-    "value": 149227254.54,
-    "weight": 8.37
+    "shares": 2138426.0,
+    "value": 150481037.62,
+    "weight": 8.51
    },
    "VCYT": {
     "company": "VERACYTE INC",
-    "shares": 1614239.0,
-    "value": 57466908.4,
-    "weight": 3.22
+    "shares": 1597727.0,
+    "value": 55792626.84,
+    "weight": 3.16
    },
    "WGS": {
     "company": "GENEDX HOLDINGS CORP",
-    "shares": 535783.0,
-    "value": 29473422.83,
-    "weight": 1.65
+    "shares": 530303.0,
+    "value": 28249240.81,
+    "weight": 1.6
    },
    "X9USDGSFT": {
     "company": "GOLDMAN FS TRSY OBLIG INST 468",
-    "shares": 4650301.0,
-    "value": 4650300.57,
+    "shares": 4657430.0,
+    "value": 4657429.97,
     "weight": 0.26
    }
   }
  },
  "ARKK": {
-  "date": "12/23/2026",
+  "date": "12/24/2026",
   "holdings": {
    "ABSI": {
     "company": "ABSCI CORP",
-    "shares": 6405633.0,
-    "value": 54127598.85,
-    "weight": 0.95
+    "shares": 6328773.0,
+    "value": 53731282.77,
+    "weight": 0.94
    },
    "ACHR": {
     "company": "ARCHER AVIATION INC-A",
-    "shares": 19599178.0,
-    "value": 56641624.42,
+    "shares": 19363990.0,
+    "value": 56736490.7,
     "weight": 1.0
    },
    "AMD": {
     "company": "ADVANCED MICRO DEVICES",
-    "shares": 304465.0,
-    "value": 144815732.6,
-    "weight": 2.55
+    "shares": 300829.0,
+    "value": 146690236.98,
+    "weight": 2.58
    },
    "AMZN": {
     "company": "AMAZON.COM INC",
-    "shares": 473632.0,
-    "value": 129221018.56,
-    "weight": 2.27
+    "shares": 467962.0,
+    "value": 127865936.88,
+    "weight": 2.25
    },
    "ANT": {
     "company": "ANTHROPIC PBC-CL A",
-    "shares": 1598429.0,
-    "value": 220343437.65,
-    "weight": 3.88
+    "shares": 1579259.0,
+    "value": 241484493.69,
+    "weight": 4.24
    },
    "ARKY": {
     "company": "ARK ACTIVE AUTOCALL INC ETF",
-    "shares": 2598721.0,
-    "value": 48128312.92,
-    "weight": 0.85
+    "shares": 2562349.0,
+    "value": 47762185.36,
+    "weight": 0.84
    },
    "BEAM": {
     "company": "BEAM THERAPEUTICS INC",
-    "shares": 3736657.0,
-    "value": 97825680.26,
-    "weight": 1.72
+    "shares": 3691819.0,
+    "value": 96836412.37,
+    "weight": 1.7
    },
    "BLSH": {
     "company": "BULLISH",
-    "shares": 3384207.0,
-    "value": 84605175.0,
-    "weight": 1.49
+    "shares": 3343599.0,
+    "value": 86264854.2,
+    "weight": 1.52
    },
    "BMNR": {
     "company": "BITMINE IMMERSION TECHNOLOGI",
-    "shares": 5003821.0,
-    "value": 63698641.33,
-    "weight": 1.12
+    "shares": 4943791.0,
+    "value": 65505230.75,
+    "weight": 1.15
    },
    "BREADUMMY": {
     "company": "BRERA HOLDINGS PLC WTS",
     "shares": 431626.0,
-    "value": 280556.71,
-    "weight": 0.0
+    "value": 293505.48,
+    "weight": 0.01
    },
    "BWXT": {
     "company": "BWX TECHNOLOGIES INC",
-    "shares": 484775.0,
-    "value": 66675953.5,
-    "weight": 1.17
+    "shares": 478961.0,
+    "value": 67677189.3,
+    "weight": 1.19
    },
    "CBRS": {
     "company": "CEREBRAS SYSTEMS INC - A",
-    "shares": 1309814.0,
-    "value": 167512112.46,
-    "weight": 2.95
+    "shares": 1294100.0,
+    "value": 168621230.0,
+    "weight": 2.96
    },
    "CERS": {
     "company": "CERUS CORP",
-    "shares": 4495585.0,
-    "value": 11059139.1,
+    "shares": 4441639.0,
+    "value": 11059681.11,
     "weight": 0.19
    },
    "COIN": {
     "company": "COINBASE GLOBAL INC -CLASS A",
-    "shares": 1847956.0,
-    "value": 179399568.48,
-    "weight": 3.16
+    "shares": 1825798.0,
+    "value": 179348137.54,
+    "weight": 3.15
    },
    "CRCL": {
     "company": "CIRCLE INTERNET GROUP INC",
-    "shares": 4335055.0,
-    "value": 201970212.45,
-    "weight": 3.56
+    "shares": 4283035.0,
+    "value": 200531698.7,
+    "weight": 3.52
    },
    "CRSP": {
     "company": "CRISPR THERAPEUTICS AG",
-    "shares": 3464332.0,
-    "value": 135940387.68,
-    "weight": 2.39
+    "shares": 3461479.0,
+    "value": 138355315.63,
+    "weight": 2.43
    },
    "CRWV": {
     "company": "COREWEAVE INC-CL A",
-    "shares": 2820738.0,
-    "value": 147439975.26,
-    "weight": 2.6
+    "shares": 2786898.0,
+    "value": 155341694.52,
+    "weight": 2.73
    },
    "GOOG": {
     "company": "ALPHABET INC-CL C",
-    "shares": 241204.0,
-    "value": 68989168.08,
-    "weight": 1.21
+    "shares": 238324.0,
+    "value": 68041502.0,
+    "weight": 1.2
    },
    "HOOD": {
     "company": "ROBINHOOD MARKETS INC - A",
-    "shares": 2009209.0,
-    "value": 151313529.79,
-    "weight": 2.66
+    "shares": 1985107.0,
+    "value": 150391706.32,
+    "weight": 2.64
    },
    "KTOS": {
     "company": "KRATOS DEFENSE & SECURITY",
-    "shares": 1933535.0,
-    "value": 66610280.75,
-    "weight": 1.17
+    "shares": 1910333.0,
+    "value": 64760288.7,
+    "weight": 1.14
    },
    "META": {
     "company": "META PLATFORMS INC-CLASS A",
-    "shares": 160466.0,
-    "value": 117467530.64,
-    "weight": 2.07
+    "shares": 158558.0,
+    "value": 115782222.76,
+    "weight": 2.03
    },
    "NET": {
     "company": "CLOUDFLARE INC - CLASS A",
-    "shares": 170717.0,
-    "value": 66338919.03,
+    "shares": 168683.0,
+    "value": 66692197.71,
     "weight": 1.17
    },
    "NTLA": {
     "company": "INTELLIA THERAPEUTICS INC",
-    "shares": 11928916.0,
-    "value": 112012521.24,
+    "shares": 11785780.0,
+    "value": 112200625.6,
     "weight": 1.97
    },
    "NTRA": {
     "company": "NATERA INC",
-    "shares": 195686.0,
-    "value": 61717407.54,
-    "weight": 1.09
+    "shares": 193346.0,
+    "value": 60612037.54,
+    "weight": 1.06
    },
    "NVDA": {
     "company": "NVIDIA CORP",
-    "shares": 452853.0,
-    "value": 61103455.29,
-    "weight": 1.08
+    "shares": 447435.0,
+    "value": 63003322.35,
+    "weight": 1.11
    },
    "PACB": {
     "company": "PACIFIC BIOSCIENCES OF CALIF",
-    "shares": 7369064.0,
-    "value": 11864193.04,
+    "shares": 7280648.0,
+    "value": 12085875.68,
     "weight": 0.21
    },
    "PLTR": {
     "company": "PALANTIR TECHNOLOGIES INC-A",
-    "shares": 796083.0,
-    "value": 163794077.25,
-    "weight": 2.88
+    "shares": 786543.0,
+    "value": 163467231.69,
+    "weight": 2.87
    },
    "PPKALSHIC": {
     "company": "KALSHI INC.",
@@ -658,324 +658,324 @@
     "company": "OPENAI GROUP PBC SERIES C",
     "shares": 254476.0,
     "value": 252456045.85,
-    "weight": 4.44
+    "weight": 4.43
    },
    "RKLB": {
     "company": "ROCKET LAB CORP",
-    "shares": 1645513.0,
-    "value": 92543651.12,
-    "weight": 1.63
+    "shares": 1625767.0,
+    "value": 93310896.97,
+    "weight": 1.64
    },
    "RXRX": {
     "company": "RECURSION PHARMACEUTICALS-A",
-    "shares": 17648216.0,
-    "value": 52238719.36,
-    "weight": 0.92
+    "shares": 17436446.0,
+    "value": 50565693.4,
+    "weight": 0.89
    },
    "SHOP": {
     "company": "SHOPIFY INC - CLASS A",
-    "shares": 1013249.0,
-    "value": 178341956.49,
-    "weight": 3.14
+    "shares": 952771.0,
+    "value": 170050568.08,
+    "weight": 2.99
    },
    "SOFI": {
     "company": "SOFI TECHNOLOGIES INC",
-    "shares": 2492760.0,
-    "value": 32356024.8,
-    "weight": 0.57
+    "shares": 2462862.0,
+    "value": 32768378.91,
+    "weight": 0.58
    },
    "SPCX": {
     "company": "SPACE EXPLORATION TECH CORP",
-    "shares": 3630938.0,
-    "value": 545911528.3,
-    "weight": 9.61
+    "shares": 3587378.0,
+    "value": 555720725.98,
+    "weight": 9.76
    },
    "TEM": {
     "company": "TEMPUS AI INC-CL A",
-    "shares": 4647028.0,
-    "value": 317252601.56,
-    "weight": 5.58
+    "shares": 4591264.0,
+    "value": 308441115.52,
+    "weight": 5.42
    },
    "TSLA": {
     "company": "TESLA INC",
-    "shares": 1711130.0,
-    "value": 671036740.8,
-    "weight": 11.81
+    "shares": 1690610.0,
+    "value": 666134152.2,
+    "weight": 11.7
    },
    "TSM": {
     "company": "TAIWAN SEMICONDUCTOR-SP ADR",
-    "shares": 182063.0,
-    "value": 63192246.67,
-    "weight": 1.11
+    "shares": 196442.0,
+    "value": 68725233.7,
+    "weight": 1.21
    },
    "TWST": {
     "company": "TWIST BIOSCIENCE CORP",
-    "shares": 1620341.0,
-    "value": 204292593.28,
-    "weight": 3.6
+    "shares": 1600901.0,
+    "value": 199968543.91,
+    "weight": 3.51
    },
    "TXG": {
     "company": "10X GENOMICS INC-CLASS A",
-    "shares": 2268324.0,
-    "value": 156673138.68,
-    "weight": 2.76
+    "shares": 2241108.0,
+    "value": 157706769.96,
+    "weight": 2.77
    },
    "VCYT": {
     "company": "VERACYTE INC",
-    "shares": 1822107.0,
-    "value": 64867009.2,
-    "weight": 1.14
+    "shares": 1800255.0,
+    "value": 62864904.6,
+    "weight": 1.1
    },
    "WGS": {
     "company": "GENEDX HOLDINGS CORP",
-    "shares": 1045969.0,
-    "value": 57538754.69,
-    "weight": 1.01
+    "shares": 1033423.0,
+    "value": 55050443.21,
+    "weight": 0.97
    },
    "X9USDGSFT": {
     "company": "GOLDMAN FS TRSY OBLIG INST 468",
-    "shares": 4753830.0,
-    "value": 4753830.15,
-    "weight": 0.08
+    "shares": 3702535.0,
+    "value": 3702534.52,
+    "weight": 0.07
    },
    "XE": {
     "company": "X-ENERGY INC",
-    "shares": 5701168.0,
-    "value": 56099493.12,
+    "shares": 5632768.0,
+    "value": 56384007.68,
     "weight": 0.99
    },
    "XYZ": {
     "company": "BLOCK INC",
-    "shares": 1943879.0,
-    "value": 144371893.33,
-    "weight": 2.54
+    "shares": 1920569.0,
+    "value": 141891637.72,
+    "weight": 2.49
    }
   }
  },
  "ARKQ": {
-  "date": "12/23/2026",
+  "date": "12/24/2026",
   "holdings": {
    "ACHR": {
     "company": "ARCHER AVIATION INC-A",
     "shares": 12549172.0,
-    "value": 36267107.08,
+    "value": 36769073.96,
     "weight": 2.27
    },
    "AMD": {
     "company": "ADVANCED MICRO DEVICES",
     "shares": 97442.0,
-    "value": 46347312.88,
-    "weight": 2.9
+    "value": 47514668.04,
+    "weight": 2.94
    },
    "AMZN": {
     "company": "AMAZON.COM INC",
     "shares": 236300.0,
-    "value": 64469729.0,
-    "weight": 4.03
+    "value": 64566612.0,
+    "weight": 3.99
    },
    "ANT": {
     "company": "ANTHROPIC PBC-CL A",
     "shares": 278058.0,
-    "value": 38330295.3,
-    "weight": 2.39
+    "value": 42517848.78,
+    "weight": 2.63
    },
    "AUR": {
     "company": "AURORA INNOVATION INC",
     "shares": 5403054.0,
-    "value": 19396963.86,
-    "weight": 1.21
+    "value": 18694566.84,
+    "weight": 1.16
    },
    "AVAV": {
     "company": "AEROVIRONMENT INC",
     "shares": 460822.0,
-    "value": 64233978.58,
-    "weight": 4.01
+    "value": 63349200.34,
+    "weight": 3.91
    },
    "AVGO": {
     "company": "BROADCOM INC",
     "shares": 84324.0,
-    "value": 32796976.56,
-    "weight": 2.05
+    "value": 33700086.6,
+    "weight": 2.08
    },
    "BIDU": {
     "company": "BAIDU INC - SPON ADR",
     "shares": 189499.0,
-    "value": 11964966.86,
-    "weight": 0.75
+    "value": 11908117.16,
+    "weight": 0.74
    },
    "BWXT": {
     "company": "BWX TECHNOLOGIES INC",
     "shares": 195038.0,
-    "value": 26825526.52,
-    "weight": 1.68
+    "value": 27558869.4,
+    "weight": 1.7
    },
    "CAT": {
     "company": "CATERPILLAR INC",
     "shares": 39601.0,
-    "value": 22743646.32,
-    "weight": 1.42
+    "value": 23222026.4,
+    "weight": 1.43
    },
    "CCJ": {
     "company": "CAMECO CORP",
     "shares": 330138.0,
-    "value": 22016903.22,
+    "value": 22350342.6,
     "weight": 1.38
    },
    "DASH": {
     "company": "DOORDASH INC - A",
     "shares": 143408.0,
-    "value": 25080625.12,
-    "weight": 1.57
+    "value": 25030432.32,
+    "weight": 1.55
    },
    "DE": {
     "company": "DEERE & CO",
     "shares": 65707.0,
-    "value": 41446004.39,
+    "value": 41926322.56,
     "weight": 2.59
    },
    "ESLT": {
     "company": "ELBIT SYSTEMS LTD",
     "shares": 21643.0,
-    "value": 18338546.76,
-    "weight": 1.15
+    "value": 18275132.77,
+    "weight": 1.13
    },
    "GOOG": {
     "company": "ALPHABET INC-CL C",
     "shares": 224597.0,
-    "value": 64239233.94,
-    "weight": 4.01
+    "value": 64122443.5,
+    "weight": 3.96
    },
    "ISRG": {
     "company": "INTUITIVE SURGICAL INC",
     "shares": 69765.0,
-    "value": 30118945.8,
+    "value": 30417540.0,
     "weight": 1.88
    },
    "JOBY": {
     "company": "JOBY AVIATION INC",
     "shares": 5399307.0,
-    "value": 19275525.99,
-    "weight": 1.2
+    "value": 19545491.34,
+    "weight": 1.21
    },
    "KDK": {
     "company": "KODIAK AI INC",
     "shares": 8319644.0,
-    "value": 11273117.62,
-    "weight": 0.7
+    "value": 10898733.64,
+    "weight": 0.67
    },
    "KMTUY": {
     "company": "KOMATSU LTD -SPONS ADR",
     "shares": 755851.0,
-    "value": 28586284.82,
+    "value": 29009561.38,
     "weight": 1.79
    },
    "KTOS": {
     "company": "KRATOS DEFENSE & SECURITY",
     "shares": 2429177.0,
-    "value": 83685147.65,
-    "weight": 5.23
+    "value": 82349100.3,
+    "weight": 5.09
    },
    "LHX": {
     "company": "L3HARRIS TECHNOLOGIES INC",
     "shares": 208713.0,
-    "value": 57354332.4,
-    "weight": 3.58
+    "value": 57272934.33,
+    "weight": 3.54
    },
    "LUNR": {
     "company": "INTUITIVE MACHINES INC",
     "shares": 3112882.0,
-    "value": 31720267.58,
-    "weight": 1.98
+    "value": 31471237.02,
+    "weight": 1.94
    },
    "NVDA": {
     "company": "NVIDIA CORP",
     "shares": 446476.0,
-    "value": 60243006.68,
-    "weight": 3.76
+    "value": 62868285.56,
+    "weight": 3.88
    },
    "OKLO": {
     "company": "OKLO INC",
     "shares": 614466.0,
-    "value": 12528961.74,
+    "value": 12584263.68,
     "weight": 0.78
    },
    "PLTR": {
     "company": "PALANTIR TECHNOLOGIES INC-A",
     "shares": 301309.0,
-    "value": 61994326.75,
+    "value": 62621049.47,
     "weight": 3.87
    },
    "PONY": {
     "company": "PONY AI INC",
     "shares": 3006973.0,
-    "value": 8690151.97,
-    "weight": 0.54
+    "value": 8840500.62,
+    "weight": 0.55
    },
    "RKLB": {
     "company": "ROCKET LAB CORP",
     "shares": 1272384.0,
-    "value": 71558876.16,
-    "weight": 4.47
+    "value": 73028479.68,
+    "weight": 4.51
    },
    "SNPS": {
     "company": "SYNOPSYS INC",
     "shares": 30091.0,
-    "value": 12701411.1,
+    "value": 12710739.31,
     "weight": 0.79
    },
    "SPCX": {
     "company": "SPACE EXPLORATION TECH CORP",
     "shares": 1159296.0,
-    "value": 174300153.6,
-    "weight": 10.89
+    "value": 179586543.36,
+    "weight": 11.1
    },
    "SYM UQ": {
     "company": "SYMBOTIC INC",
     "shares": 911071.0,
-    "value": 31003746.13,
-    "weight": 1.94
+    "value": 30630207.02,
+    "weight": 1.89
    },
    "TER": {
     "company": "TERADYNE INC",
     "shares": 225104.0,
-    "value": 50405287.68,
+    "value": 50961294.56,
     "weight": 3.15
    },
    "TRMB": {
     "company": "TRIMBLE INC",
     "shares": 645030.0,
-    "value": 36553850.1,
-    "weight": 2.28
+    "value": 36392592.6,
+    "weight": 2.25
    },
    "TSLA": {
     "company": "TESLA INC",
     "shares": 544137.0,
-    "value": 213388765.92,
-    "weight": 13.33
+    "value": 214400860.74,
+    "weight": 13.25
    },
    "TSM": {
     "company": "TAIWAN SEMICONDUCTOR-SP ADR",
     "shares": 118219.0,
-    "value": 41032632.71,
+    "value": 41358917.15,
     "weight": 2.56
    },
    "WRD": {
     "company": "WERIDE INC-ADR",
     "shares": 3834733.0,
-    "value": 11734282.98,
-    "weight": 0.73
+    "value": 11657588.32,
+    "weight": 0.72
    },
    "X9USDGSFT": {
     "company": "GOLDMAN FS TRSY OBLIG INST 468",
-    "shares": 1362398.0,
-    "value": 1362398.38,
+    "shares": 1482406.0,
+    "value": 1482405.63,
     "weight": 0.09
    },
    "XE": {
     "company": "X-ENERGY INC",
     "shares": 1682165.0,
-    "value": 16552503.6,
-    "weight": 1.03
+    "value": 16838471.65,
+    "weight": 1.04
    }
   }
  },
