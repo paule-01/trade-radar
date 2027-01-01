@@ -448,7 +448,7 @@
    "TEM": {
     "company": "TEMPUS AI INC-CL A",
     "shares": 2367659.0,
-    "value": 153305920.25,
+    "value": 153305920.3,
     "weight": 8.8
    },
    "TWST": {
@@ -501,19 +501,19 @@
    "AMD": {
     "company": "ADVANCED MICRO DEVICES",
     "shares": 298405.0,
-    "value": 141160485.25,
+    "value": 141160485.3,
     "weight": 2.57
    },
    "AMZN": {
     "company": "AMAZON.COM INC",
     "shares": 464182.0,
-    "value": 126183234.88,
+    "value": 126183234.9,
     "weight": 2.3
    },
    "ANT": {
     "company": "ANTHROPIC PBC-CL A",
     "shares": 1566479.0,
-    "value": 240250884.23,
+    "value": 240250884.2,
     "weight": 4.38
    },
    "ARKY": {
@@ -555,7 +555,7 @@
    "CBRS": {
     "company": "CEREBRAS SYSTEMS INC - A",
     "shares": 1283624.0,
-    "value": 146564188.32,
+    "value": 146564188.3,
     "weight": 2.67
    },
    "CERS": {
@@ -585,7 +585,7 @@
    "CRWV": {
     "company": "COREWEAVE INC-CL A",
     "shares": 2764338.0,
-    "value": 148776671.16,
+    "value": 148776671.2,
     "weight": 2.71
    },
    "GOOG": {
@@ -597,7 +597,7 @@
    "HOOD": {
     "company": "ROBINHOOD MARKETS INC - A",
     "shares": 1969039.0,
-    "value": 138384060.92,
+    "value": 138384060.9,
     "weight": 2.52
    },
    "KTOS": {
@@ -609,7 +609,7 @@
    "META": {
     "company": "META PLATFORMS INC-CLASS A",
     "shares": 157286.0,
-    "value": 110916514.34,
+    "value": 110916514.3,
     "weight": 2.02
    },
    "NET": {
@@ -621,7 +621,7 @@
    "NTLA": {
     "company": "INTELLIA THERAPEUTICS INC",
     "shares": 11690356.0,
-    "value": 110707671.32,
+    "value": 110707671.3,
     "weight": 2.02
    },
    "NTRA": {
@@ -645,7 +645,7 @@
    "PLTR": {
     "company": "PALANTIR TECHNOLOGIES INC-A",
     "shares": 780183.0,
-    "value": 166116564.36,
+    "value": 166116564.4,
     "weight": 3.03
    },
    "PPKALSHIC": {
@@ -657,7 +657,7 @@
    "PPOPENAIC": {
     "company": "OPENAI GROUP PBC SERIES C",
     "shares": 254476.0,
-    "value": 252456045.85,
+    "value": 252456045.9,
     "weight": 4.6
    },
    "RKLB": {
@@ -675,7 +675,7 @@
    "SHOP": {
     "company": "SHOPIFY INC - CLASS A",
     "shares": 945067.0,
-    "value": 166388496.02,
+    "value": 166388496.0,
     "weight": 3.03
    },
    "SOFI": {
@@ -699,7 +699,7 @@
    "TSLA": {
     "company": "TESLA INC",
     "shares": 1659494.0,
-    "value": 643120304.76,
+    "value": 643120304.8,
     "weight": 11.71
    },
    "TSM": {
@@ -717,7 +717,7 @@
    "TXG": {
     "company": "10X GENOMICS INC-CLASS A",
     "shares": 2222964.0,
-    "value": 159920030.16,
+    "value": 159920030.2,
     "weight": 2.91
    },
    "VCYT": {
@@ -747,7 +747,7 @@
    "XYZ": {
     "company": "BLOCK INC",
     "shares": 1905029.0,
-    "value": 138095552.21,
+    "value": 138095552.2,
     "weight": 2.52
    }
   }
